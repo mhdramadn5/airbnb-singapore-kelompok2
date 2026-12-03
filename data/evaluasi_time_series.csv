@@ -1,0 +1,6 @@
+Model,MAE,RMSE,MAPE (%)
+Naive (nilai bulan terakhir),107.2,145.9,13.3
+Seasonal naive (bulan sama tahun lalu),234.5,251.4,32.0
+"Holt-Winters (log, aditif)",86.1,103.4,12.4
+"SARIMA(2,1,2)(1,0,0)12 tanpa dummy",147.2,157.8,21.3
+"SARIMAX(1,1,0)(1,0,1)12 + dummy COVID-19",82.7,99.1,11.3
